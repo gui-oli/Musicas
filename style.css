@@ -1,0 +1,27 @@
+*{
+    background-color: paleturquoise;
+    text-align: center;
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;  
+    align-items: center;
+}
+
+input, select{
+     margin-right: 50px;
+     padding: 10px;
+     width: 500px;
+     background-color: white;
+    }
+    
+    button{
+        margin-right: 50px;
+        width: 524px;
+        padding: 10px;
+        margin-top: 50px;
+        background-color: darkblue;
+        color: white;
+}
